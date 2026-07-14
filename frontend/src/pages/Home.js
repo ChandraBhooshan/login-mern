@@ -23,7 +23,8 @@ function Home() {
   const fetchProducts = async () => {
     try {
       // const url = "http://localhost:8080/products";
-      const url = `https://www.protonpulse.in/login-me/products`;
+      // const url = `https://www.protonpulse.in/login-me/products`;
+      const url = "https://login-mern-olive.vercel.app/products";
       const headers = {
         headers: {
           Authorization: localStorage.getItem("token"),
